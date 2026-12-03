@@ -31,7 +31,7 @@ public final class AssemblerTest {
         }
         for (String bad : List.of("@", "@-1", "@٣", "@1x", "(1X)", "(LOOP", "( )",
                 "@32768", "@999999999999999999999999999999", "D=Q", "Q=D", "D;BAD",
-                "(X)\n(X)", "(R0)", "D==M", "D=M;;JMP")) {
+                "(X)\n(X)", "(R0)", "D==M", "D=M;;JMP", "=D", "D;", "=D;")) {
             try {
                 HackAssembler.assemble("// first line\n" + bad);
                 throw new AssertionError("Accepted: " + bad);

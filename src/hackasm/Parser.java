@@ -40,6 +40,10 @@ final class Parser {
                 String dest = assignment.length == 2 ? assignment[0] : "";
                 String comp = assignment.length == 2 ? assignment[1] : assignment[0];
                 String jump = branch.length == 2 ? branch[1] : "";
+                if ((assignment.length == 2 && dest.isEmpty())
+                        || (branch.length == 2 && jump.isEmpty())) {
+                    throw new AssemblyException("empty field in C-instruction: '" + text + "'", line);
+                }
                 instructions.add(new Instruction.Compute(dest, comp, jump, line));
             }
         }
