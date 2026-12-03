@@ -35,7 +35,7 @@ Files: README.md, AGENTS.md, LICENSE, NOTICE, .vscode/*, .github/workflows/tests
 - [x] Описать запуск, устройство, происхождение и сценарий демонстрации агента.
 - [x] Настроить VS Code tasks и GitHub Actions с JDK 17.
 - [x] Повторить tests и пример Add.asm из каталога с пробелами.
-- [ ] Публикация в GitHub после авторизации (папка VS Code уже открыта).
+- [x] Публикация в GitHub после авторизации; папка и панель Codex открыты в VS Code.
 
 ## Проверка выполнения
 - Исходный Python: 7 golden, 29 unit и 11 CLI — PASS.
@@ -43,3 +43,4 @@ Files: README.md, AGENTS.md, LICENSE, NOTICE, .vscode/*, .github/workflows/tests
 - Отдельный JAR и запуск shell из другого cwd с пробелами в путях — PASS.
 - Независимое ревью: исправлен P2 (пустые поля =D / D; / =D;) через RED→GREEN.
 - Совместимость: добавлена строгая проверка пустых полей C-команд, которых исходная Python-версия не отклоняет.
+- GitHub Actions на JDK 17: PASS, https://github.com/unlose/assembler-java/actions/runs/47177947489
