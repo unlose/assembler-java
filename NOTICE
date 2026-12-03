@@ -1,0 +1,6 @@
+Based on nand2tetris_spmi by Oleg Kosarev (MIT).
+Source: https://gitverse.ru/oleg.v.kosarev/nand2tetris_spmi
+Revision: 7a4ff3a9d02ca9d91ca2139c10623112a3ba661a
+The Python implementation was reimplemented in Java with AI-agent assistance.
+Fixtures in tests/asm and tests/hack were copied from the upstream repository.
+The original MIT license is preserved in LICENSE.
